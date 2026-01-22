@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+/* Reduce table row height */
+.ant-table-tbody > tr > td {
+  padding: 0 6px !important;
+  font-size: 13px;
+  line-height: 24px !important;
+}
+
+/* Reduce header height */
+.ant-table-thead > tr > th {
+  padding: 0 6px !important;
+  font-size: 13px;
+  line-height: 25px !important;
+}
+
+/* .custom-table .ant-table-tbody button{
+    height: 18px;
+    line-height: 18px;
+    padding: 0 6px;
+}    */
+
+.ant-btn-sm {
+  padding: 0 18px;
+  height: 22px;
+  font-size: 12px;
+}
+
+.search-input {
+  width: 260px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Menu item hover */
+.ant-menu-dark .ant-menu-item:hover,
+.ant-menu-dark .ant-menu-submenu-title:hover {
+  background-color: #ffffff !important; /* blue */
+  color: #1890ff !important;
+}
+
+/* Icon color on hover */
+.ant-menu-dark .ant-menu-item:hover .anticon,
+.ant-menu-dark .ant-menu-submenu-title:hover .anticon {
+  color: #1890ff !important;
+}
+
+/* Selected item */
+.ant-menu-dark .ant-menu-item-selected {
+  color: #1890ff !important;
+  background-color: #1890ff !important; /* darker blue */
+} */
+
+/* Selected icon */
+.ant-menu-dark .ant-menu-item-selected .anticon {
+  color: #1890ff !important;
+}
+
+/* Default icon color - blue */
+.ant-menu-dark .ant-menu-item .anticon,
+.ant-menu-dark .ant-menu-submenu-title .anticon {
+  color: #1890ff !important;
+}
+
+/* Icon stays blue on hover */
+.ant-menu-dark .ant-menu-item:hover .anticon,
+.ant-menu-dark .ant-menu-submenu-title:hover .anticon {
+  color: #1890ff !important;
+}
+
+/* Selected item icon also blue */
+.ant-menu-dark .ant-menu-item-selected .anticon {
+  color: #1890ff !important;
+}
+
+/* Tablet */
+/* @media (max-width: 768px) {
+  .search-input {
+    width: 160px;
+    font-size: 13px;
+  }
+}
+
+/* Mobile */
+/* @media (max-width: 480px) {
+  .search-input {
+    width: 120px;
+    padding: 0 8px;
+  }
+}  */
+
